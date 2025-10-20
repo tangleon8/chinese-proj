@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="UMBC black and gold theme blocks">
+  <rect width="640" height="360" fill="#000"/>
+  <rect x="40" y="60" width="560" height="60" fill="#ffc400"/>
+  <rect x="40" y="150" width="560" height="60" fill="#111"/>
+  <rect x="40" y="240" width="560" height="60" fill="#ffc400"/>
+  <text x="60" y="195" font-family="Arial, sans-serif" font-size="48" font-weight="800" fill="#ffc400">BLACK • GOLD</text>
+</svg>
+

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-label="Breakfast egg bao">
+  <rect width="480" height="300" fill="#fffef1"/>
+  <g transform="translate(80,120)" fill="#fff" stroke="#333" stroke-width="4">
+    <circle cx="160" cy="0" r="70"/>
+    <path d="M120,-10 C140,-40 180,-40 200,-10" fill="none"/>
+    <text x="86" y="90" font-family="Arial" font-size="20" fill="#e0b800">Breakfast</text>
+  </g>
+</svg>
+

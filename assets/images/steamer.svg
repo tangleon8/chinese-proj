@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Bamboo steamer with baozi">
+  <defs>
+    <linearGradient id="wood" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8d99b"/>
+      <stop offset="1" stop-color="#e3b768"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="#fff9e8"/>
+  <ellipse cx="320" cy="230" rx="260" ry="40" fill="#d8caa6"/>
+  <g>
+    <ellipse cx="320" cy="200" rx="220" ry="60" fill="url(#wood)" stroke="#c49a50" stroke-width="6"/>
+    <ellipse cx="320" cy="180" rx="220" ry="60" fill="none" stroke="#c49a50" stroke-width="6"/>
+    <g fill="#fff" stroke="#333" stroke-width="3">
+      <circle cx="240" cy="180" r="32"/>
+      <circle cx="320" cy="170" r="34"/>
+      <circle cx="400" cy="182" r="30"/>
+    </g>
+    <g stroke="#bbb" stroke-width="4" stroke-linecap="round">
+      <path d="M210,120 C205,95 235,95 230,70" fill="none"/>
+      <path d="M320,120 C315,95 345,95 340,70" fill="none"/>
+      <path d="M430,120 C425,95 455,95 450,70" fill="none"/>
+    </g>
+  </g>
+</svg>
+

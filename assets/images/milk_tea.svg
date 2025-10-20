@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Milk tea cup">
+  <rect width="640" height="360" fill="#fffaf3"/>
+  <g transform="translate(230,60)">
+    <rect x="0" y="0" width="180" height="240" rx="12" fill="#ffe4c4" stroke="#d7b08a" stroke-width="6"/>
+    <rect x="0" y="0" width="180" height="40" rx="12" fill="#000"/>
+    <rect x="20" y="60" width="140" height="120" fill="#f1c89c"/>
+    <g fill="#8a5a44">
+      <circle cx="40" cy="160" r="6"/>
+      <circle cx="70" cy="180" r="6"/>
+      <circle cx="120" cy="170" r="6"/>
+      <circle cx="90" cy="150" r="6"/>
+    </g>
+  </g>
+</svg>
+

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Team smiles">
+  <rect width="640" height="360" fill="#f6f9ff"/>
+  <g transform="translate(120,90)">
+    <circle cx="60" cy="60" r="40" fill="#ffd" stroke="#ccc"/>
+    <path d="M40,70 C60,90 80,90 100,70" fill="none" stroke="#444" stroke-width="4"/>
+    <circle cx="220" cy="60" r="40" fill="#ffd" stroke="#ccc"/>
+    <path d="M200,70 C220,90 240,90 260,70" fill="none" stroke="#444" stroke-width="4"/>
+    <circle cx="380" cy="60" r="40" fill="#ffd" stroke="#ccc"/>
+    <path d="M360,70 C380,90 400,90 420,70" fill="none" stroke="#444" stroke-width="4"/>
+  </g>
+</svg>
+

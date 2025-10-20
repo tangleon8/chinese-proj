@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>结账 Checkout | Retriever Baozi 包子坊</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="checkout">
+    <header class="site-header">
+      <div class="topbar">
+        <div class="brand">
+          <img src="assets/images/baozi_logo.svg" alt="Logo: baozi" />
+          <div class="title">Retriever <span class="gold">Baozi</span> <span class="zh">包子坊</span></div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰ Menu</button>
+        <nav id="primary-nav" class="primary-nav">
+          <a href="index.html">首页 Home</a>
+          <a href="menu.html">菜单 Menu</a>
+          <a href="recipe.html">做法 Recipe</a>
+          <a href="business.html">计划 Plan</a>
+          <a href="gallery.html">照片 Photos</a>
+          <a href="contact.html">联系 Contact</a>
+          <a class="active" href="checkout.html" id="cart-link"><span class="cart-label">购物车 Cart</span><span id="cart-count" class="badge">0</span></a>
+        </nav>
+      </div>
+      <section class="hero">
+        <div class="hero-inner">
+          <div>
+            <h1 class="zh">结账 · 下单</h1>
+            <div class="pinyin">Jiézhàng · Xiàdān</div>
+            <p class="en">Edit your cart, choose pickup, and place order.</p>
+          </div>
+          <div>
+            <img src="assets/images/baozi_variety.svg" alt="Baozi assortment" style="width:100%;height:auto" />
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="checkout-section" class="reveal">
+        <h2 class="zh">购物车 · Cart</h2>
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th class="zh">商品 Item</th>
+              <th class="zh">单价 Price</th>
+              <th class="zh">数量 Qty</th>
+              <th class="zh">小计 Subtotal</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cart-body">
+            <tr><td colspan="5" class="muted">加载中 Loading…</td></tr>
+          </tbody>
+        </table>
+        <h3 class="zh">合计 Total：<span id="cart-total">$0.00</span></h3>
+
+        <h2 class="zh">取餐信息 Pickup Info</h2>
+        <form id="checkout-form" class="card" style="max-width:720px">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
+            <label>姓名 Name
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>邮箱 Email
+              <input type="email" name="email" required placeholder="you@umbc.edu" />
+            </label>
+            <label>取餐时间 Pickup Time
+              <select name="time" required>
+                <option value="">请选择 · Choose…</option>
+                <option>ASAP (15–20 min)</option>
+                <option>12:00–12:15</option>
+                <option>12:15–12:30</option>
+                <option>12:30–12:45</option>
+                <option>17:30–17:45</option>
+                <option>17:45–18:00</option>
+              </select>
+            </label>
+            <label>备注 Notes
+              <input type="text" name="notes" placeholder="Less scallion, etc." />
+            </label>
+          </div>
+          <div class="cta-row">
+            <a class="btn secondary" href="menu.html">继续点单 Continue Ordering</a>
+            <button class="btn" type="submit">下单 Place Order</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="confirmation-section" style="display:none" class="reveal">
+        <div id="order-receipt" class="card"></div>
+        <div class="cta-row"><a class="btn" href="index.html">返回首页 Back Home</a></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>© 2025 Retriever Baozi 包子坊</div>
+        <div><a href="business.html">投资/Investor Info</a> · <a href="contact.html">联系/Contact</a></div>
+      </div>
+    </footer>
+    <script src="scripts.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>菜单 Menu | Retriever Baozi 包子坊</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="menu">
+    <header class="site-header">
+      <div class="topbar">
+        <div class="brand">
+          <img src="assets/images/baozi_logo.svg" alt="Logo: baozi" />
+          <div class="title">Retriever <span class="gold">Baozi</span> <span class="zh">包子坊</span></div>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰ Menu</button>
+        <nav id="primary-nav" class="primary-nav">
+          <a href="index.html">首页 Home</a>
+          <a class="active" href="menu.html">菜单 Menu</a>
+          <a href="recipe.html">做法 Recipe</a>
+          <a href="business.html">计划 Plan</a>
+          <a href="gallery.html">照片 Photos</a>
+          <a href="contact.html">联系 Contact</a>
+          <a href="checkout.html" id="cart-link"><span class="cart-label">购物车 Cart</span><span id="cart-count" class="badge">0</span></a>
+        </nav>
+      </div>
+      <section class="hero">
+        <div class="hero-inner">
+          <div>
+            <h1 class="zh">菜单与价格</h1>
+            <div class="pinyin">Càidān yǔ jiàgé</div>
+            <p class="en">Buns, combos, and drinks. Student-friendly pricing.</p>
+          </div>
+          <div>
+            <img src="assets/images/baozi_variety.svg" alt="Baozi assortment" style="width:100%;height:auto" />
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="reveal">
+        <h2 class="zh">经典包子 Classic Baozi</h2>
+        <div class="pinyin">Jīngdiǎn bāozi</div>
+        <div class="grid cards">
+          <article class="card">
+            <img src="https://assets.tmecosys.cn/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/9D11F075-6015-43B9-BA88-8363C309D943/Derivates/71114eef-973b-4b25-9ca7-a2b3dabbb89e.jpg" alt="Pork bao" style="width:100%;height:auto" />
+            <h3 class="zh">鲜肉包</h3>
+            <div class="pinyin">Xiān ròu bāo</div>
+            <p class="en">Pork + scallion, pepper soy juice.</p>
+            <p class="zh">多汁鲜香，入口回甜。</p>
+            <p><strong>$3.25</strong></p>
+            <p><button class="btn" data-add="pork">加入购物车 Add</button></p>
+          </article>
+          <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQCC0D_BCKsstT8qQs9Jxo-dtWQpHNn8ku2w&s" alt="Chicken curry bao" style="width:100%;height:auto" />
+            <h3 class="zh">咖喱鸡包</h3>
+            <div class="pinyin">Gālī jī bāo</div>
+            <p class="en">Mild curry chicken, campus favorite.</p>
+            <p class="zh">金黄微辣，香气浓郁。</p>
+            <p><strong>$3.50</strong></p>
+            <p><button class="btn" data-add="curry_chicken">加入购物车 Add</button></p>
+          </article>
+          <article class="card">
+            <img src="https://maggieats.com/wp-content/uploads/2020/11/14DB244E-6002-4359-A0A3-DD2862E62B71-500x500.jpg" alt="Veggie bao" style="width:100%;height:auto" />
+            <h3 class="zh">香菇青菜包</h3>
+            <div class="pinyin">Xiānggū qīngcài bāo</div>
+            <p class="en">Mushroom, bok choy, glass noodles.</p>
+            <p class="zh">清爽鲜美，素食可选。</p>
+            <p><strong>$3.25</strong></p>
+            <p><button class="btn" data-add="veggie_mushroom">加入购物车 Add</button></p>
+          </article>
+          <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZBQvO4f6mB2DxPZOtOutnosEqhYMvIjaDUg&s" alt="Breakfast egg bao" style="width:100%;height:auto" />
+            <h3 class="zh">鸡蛋香葱包</h3>
+            <div class="pinyin">Jīdàn xiāngcōng bāo</div>
+            <p class="en">Egg + chives, breakfast soft bite.</p>
+            <p class="zh">早晨首选，柔软暖胃。</p>
+            <p><strong>$3.00</strong></p>
+            <p><button class="btn" data-add="egg_chive">加入购物车 Add</button></p>
+          </article>
+          <article class="card">
+            <img src="https://redhousespice.com/wp-content/uploads/2021/01/steamed-red-bean-buns-1.jpg" alt="Red bean bao" style="width:100%;height:auto" />
+            <h3 class="zh">红豆沙包</h3>
+            <div class="pinyin">Hóng dòushā bāo</div>
+            <p class="en">Sweet red bean paste.</p>
+            <p class="zh">细腻香甜，不腻刚好。</p>
+            <p><strong>$2.90</strong></p>
+            <p><button class="btn" data-add="red_bean">加入购物车 Add</button></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <h2 class="zh">更多口味 More Flavors</h2>
+        <div class="grid cards">
+          <article class="card"><h3 class="zh">牛肉洋葱包</h3><div class="pinyin">Niúròu yángcōng bāo</div><p class="en">Beef & Onion</p><p><strong>$3.60</strong></p><p><button class="btn" data-add="beef_onion">加入购物车 Add</button></p></article>
+          <article class="card"><h3 class="zh">叉烧包</h3><div class="pinyin">Chāshāo bāo</div><p class="en">Char Siu</p><p><strong>$3.50</strong></p><p><button class="btn" data-add="char_siu">加入购物车 Add</button></p></article>
+          <article class="card"><h3 class="zh">泡菜猪肉包</h3><div class="pinyin">Pàocài zhūròu bāo</div><p class="en">Kimchi Pork</p><p><strong>$3.60</strong></p><p><button class="btn" data-add="kimchi_pork">加入购物车 Add</button></p></article>
+          <article class="card"><h3 class="zh">麻婆豆腐包(素)</h3><div class="pinyin">Mápó dòufu</div><p class="en">Mapo Tofu Veg</p><p><strong>$3.40</strong></p><p><button class="btn" data-add="mapo_tofu">加入购物车 Add</button></p></article>
+          <article class="card"><h3 class="zh">奶黄包</h3><div class="pinyin">Nǎihuáng bāo</div><p class="en">Custard</p><p><strong>$3.10</strong></p><p><button class="btn" data-add="custard">加入购物车 Add</button></p></article>
+          <article class="card"><h3 class="zh">黑芝麻包</h3><div class="pinyin">Hēi zhīma bāo</div><p class="en">Black Sesame</p><p><strong>$3.10</strong></p><p><button class="btn" data-add="black_sesame">加入购物车 Add</button></p></article>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <h2 class="zh">套餐 Combos</h2>
+        <div class="pinyin">Tàocān</div>
+        <table>
+          <thead>
+            <tr>
+              <th class="zh">名称</th>
+              <th class="zh">内容</th>
+              <th class="zh">价格</th>
+              <th class="zh">加入</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="zh">学生套餐 A</td>
+              <td class="zh">任意包子 2 枚 + 茶 1 杯</td>
+              <td>$7.50</td>
+              <td><button class="btn" data-add="pork">+1</button> <button class="btn" data-add="jasmine_tea">+茶</button></td>
+            </tr>
+            <tr>
+              <td class="zh">能量套餐 B</td>
+              <td class="zh">任意包子 3 枚 + 奶茶 1 杯</td>
+              <td>$10.50</td>
+              <td><button class="btn" data-add="pork">+1</button> <button class="btn" data-add="curry_chicken">+1</button> <button class="btn" data-add="milk_tea">+奶茶</button></td>
+            </tr>
+            <tr>
+              <td class="zh">早餐套餐 C</td>
+              <td class="zh">鸡蛋香葱包 2 枚 + 热豆浆</td>
+              <td>$6.95</td>
+              <td><button class="btn" data-add="egg_chive">+蛋葱</button> <button class="btn" data-add="soy_milk">+豆浆</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="reveal">
+        <h2 class="zh">饮品 Drinks</h2>
+        <div class="pinyin">Yǐnpǐn</div>
+        <ul>
+          <li class="zh">黑糖奶茶（冰/热） $4.25 <button class="btn" data-add="milk_tea">加入</button></li>
+          <li class="zh">茉莉绿茶（无糖/微糖） $3.25 <button class="btn" data-add="jasmine_tea">加入</button></li>
+          <li class="zh">豆浆（热） $2.50 <button class="btn" data-add="soy_milk">加入</button></li>
+          <li class="zh">气泡水 $2.00 <button class="btn" data-add="sparkling">加入</button></li>
+        </ul>
+        <p class="en">All prices include tax for on‑campus convenience.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>© 2025 Retriever Baozi 包子坊</div>
+        <div><a href="business.html">投资/Investor Info</a> · <a href="contact.html">联系/Contact</a></div>
+      </div>
+    </footer>
+    <script src="scripts.js"></script>
+  </body>
+  </html>

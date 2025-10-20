@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Baozi close-up">
+  <rect width="640" height="360" fill="#fff7ec"/>
+  <g transform="translate(180,90)">
+    <circle cx="140" cy="90" r="80" fill="#fff" stroke="#333" stroke-width="4"/>
+    <path d="M100,80 C120,40 160,40 180,80" fill="none" stroke="#333" stroke-width="4"/>
+  </g>
+</svg>
+
