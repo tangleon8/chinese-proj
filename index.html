@@ -40,37 +40,81 @@
             <p class="lang-note">主要中文与拼音，辅以少量英语。Mostly Chinese with pinyin; light English.</p>
           </div>
           <div>
-            <img src="assets/images/steamer.svg" alt="Illustration: bamboo steamer with baozi" style="width:100%;height:auto" />
+            <img src="assets/images/steamer.svg" alt="Illustration: bamboo steamer with baozi" decoding="async" />
           </div>
         </div>
       </section>
     </header>
 
     <main>
-      <section class="stats reveal">
-        <div class="stat"><div class="num">≈ 3 分钟</div><div class="label zh">平均等待 · Avg Wait</div></div>
-        <div class="stat"><div class="num">10+ 口味</div><div class="label zh">Flavors</div></div>
-        <div class="stat"><div class="num">★★★★★</div><div class="label zh">学生好评 · Student Rated</div></div>
+      <section class="section reveal" data-anim="up">
+        <div class="section-title">
+          <span class="tag">快速了解 Quick Facts</span>
+          <h2 class="zh" style="margin:0">为 UMBC 学生准备的包子</h2>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="num">≈ 3 分钟</div><div class="label zh">平均等待 · Avg Wait</div></div>
+          <div class="stat"><div class="num">10+ 口味</div><div class="label zh">Flavors</div></div>
+          <div class="stat"><div class="num">★★★★★</div><div class="label zh">学生好评 · Student Rated</div></div>
+        </div>
       </section>
-      <section class="gallery reveal">
-        <figure>
-          <img src="https://assets.tmecosys.cn/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/9D11F075-6015-43B9-BA88-8363C309D943/Derivates/71114eef-973b-4b25-9ca7-a2b3dabbb89e.jpg" alt="Baozi plate" style="width:100%;height:auto" />
+
+      <section class="section reveal stagger" data-anim="zoom" id="quick-order">
+        <div class="section-title">
+          <span class="tag">快速点单 Quick Order</span>
+          <h2 class="zh" style="margin:0">热门口味 · Hot Picks</h2>
+        </div>
+        <div class="grid cards">
+          <article class="card">
+            <img src="https://assets.tmecosys.cn/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/9D11F075-6015-43B9-BA88-8363C309D943/Derivates/71114eef-973b-4b25-9ca7-a2b3dabbb89e.jpg" alt="Pork bao" loading="lazy" decoding="async" />
+            <h3 class="zh">鲜肉包</h3><div class="pinyin">Xiān ròu bāo</div>
+            <p class="en">Juicy pork + scallion.</p>
+            <div class="cart-actions"><label class="muted">数量 Qty <input class="qty" data-qty type="number" min="1" value="1"></label><button class="btn" data-add="pork">加入购物车 Add</button></div>
+          </article>
+          <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQCC0D_BCKsstT8qQs9Jxo-dtWQpHNn8ku2w&s" alt="Curry chicken bao" loading="lazy" decoding="async" />
+            <h3 class="zh">咖喱鸡包</h3><div class="pinyin">Gālī jī bāo</div>
+            <p class="en">Campus favorite, mild curry.</p>
+            <div class="cart-actions"><label class="muted">数量 Qty <input class="qty" data-qty type="number" min="1" value="1"></label><button class="btn" data-add="curry_chicken">加入购物车 Add</button></div>
+          </article>
+          <article class="card">
+            <img src="https://maggieats.com/wp-content/uploads/2020/11/14DB244E-6002-4359-A0A3-DD2862E62B71-500x500.jpg" alt="Veggie bao" loading="lazy" decoding="async" />
+            <h3 class="zh">香菇青菜包</h3><div class="pinyin">Xiānggū qīngcài</div>
+            <p class="en">Mushroom + greens, light.</p>
+            <div class="cart-actions"><label class="muted">数量 Qty <input class="qty" data-qty type="number" min="1" value="1"></label><button class="btn" data-add="veggie_mushroom">加入购物车 Add</button></div>
+          </article>
+          <article class="card">
+            <img src="assets/images/milk_tea.svg" alt="Milk tea" loading="lazy" decoding="async" />
+            <h3 class="zh">黑糖奶茶</h3><div class="pinyin">Hēitáng nǎichá</div>
+            <p class="en">Perfect pairing.</p>
+            <div class="cart-actions"><label class="muted">数量 Qty <input class="qty" data-qty type="number" min="1" value="1"></label><button class="btn" data-add="milk_tea">加入购物车 Add</button></div>
+          </article>
+        </div>
+      </section>
+      <section class="section reveal" data-anim="left">
+        <div class="section-title"><span class="tag">食物图片 Photos</span><h2 class="zh" style="margin:0">看得见的“热气腾腾”</h2></div>
+        <div class="gallery">
+          <figure>
+          <img src="https://assets.tmecosys.cn/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/9D11F075-6015-43B9-BA88-8363C309D943/Derivates/71114eef-973b-4b25-9ca7-a2b3dabbb89e.jpg" alt="Baozi plate" loading="lazy" decoding="async" />
           <figcaption class="zh">鲜肉多汁 · <span class="pinyin">Duōzhī</span></figcaption>
         </figure>
         <figure>
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQCC0D_BCKsstT8qQs9Jxo-dtWQpHNn8ku2w&s" alt="Steamer of baozi" style="width:100%;height:auto" />
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQCC0D_BCKsstT8qQs9Jxo-dtWQpHNn8ku2w&s" alt="Steamer of baozi" loading="lazy" decoding="async" />
           <figcaption class="zh">现蒸现卖 · <span class="pinyin">Xiàn zhēng</span></figcaption>
         </figure>
         <figure>
-          <img src="https://maggieats.com/wp-content/uploads/2020/11/14DB244E-6002-4359-A0A3-DD2862E62B71-500x500.jpg" alt="Handmade bao buns" style="width:100%;height:auto" />
+          <img src="https://maggieats.com/wp-content/uploads/2020/11/14DB244E-6002-4359-A0A3-DD2862E62B71-500x500.jpg" alt="Handmade bao buns" loading="lazy" decoding="async" />
           <figcaption class="zh">手工制作 · <span class="pinyin">Shǒugōng</span></figcaption>
         </figure>
         <figure>
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZBQvO4f6mB2DxPZOtOutnosEqhYMvIjaDUg&s" alt="Bao close up" style="width:100%;height:auto" />
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZBQvO4f6mB2DxPZOtOutnosEqhYMvIjaDUg&s" alt="Bao close up" loading="lazy" decoding="async" />
           <figcaption class="zh">松软可口 · <span class="pinyin">Sōngruǎn</span></figcaption>
         </figure>
+        </div>
       </section>
-      <section class="grid cards reveal">
+      <section class="section reveal" data-anim="right">
+        <div class="section-title"><span class="tag">关于我们 About</span><h2 class="zh" style="margin:0">我们是谁 · Why Us</h2></div>
+        <div class="grid cards">
         <article class="card">
           <h3 class="zh">我们是谁</h3>
           <div class="pinyin">Wǒmen shì shéi</div>
@@ -94,33 +138,52 @@
           <p class="pinyin">Miànpí sōngruǎn, nèixiàn duōzhī, yǎo xiàqù tāngzhī wēitián, dàiyǒu jiàngxiāng yǔ hújiāo xiāng.</p>
           <p class="en">Soft dough, juicy filling, light sweetness, savory soy notes, and gentle pepper warmth.</p>
         </article>
+        </div>
       </section>
 
-      <section class="grid cards reveal">
+      <section class="section reveal" data-anim="up">
+        <div class="section-title"><span class="tag">校园运营 On Campus</span><h2 class="zh" style="margin:0">就在身边 · Easy Access</h2></div>
+        <div class="grid cards">
         <article class="card">
-          <img src="assets/images/truck.svg" alt="Food truck" style="width:100%;height:auto" />
+          <img src="assets/images/truck.svg" alt="Food truck" loading="lazy" decoding="async" />
           <h3 class="zh">校园餐车/摊位</h3>
           <div class="pinyin">Xiàoyuán cānchē/tānwèi</div>
           <p class="zh">位于 Commons 附近，课间、午餐与晚餐高峰时段开放。</p>
           <p class="en">Located near the Commons; open during class breaks and peak hours.</p>
         </article>
         <article class="card">
-          <img src="assets/images/campus.svg" alt="UMBC colors block" style="width:100%;height:auto" />
+          <img src="assets/images/campus.svg" alt="UMBC colors block" loading="lazy" decoding="async" />
           <h3 class="zh">黑金主题</h3>
           <div class="pinyin">Hēi jīn zhǔtí</div>
           <p class="zh">视觉采用 UMBC 黑金配色，识别度高，拍照好看。</p>
           <p class="en">UMBC black-and-gold branding for clear visibility and shareable photos.</p>
         </article>
         <article class="card">
-          <img src="assets/images/milk_tea.svg" alt="Milk tea" style="width:100%;height:auto" />
+          <img src="assets/images/milk_tea.svg" alt="Milk tea" loading="lazy" decoding="async" />
           <h3 class="zh">配饮推荐</h3>
           <div class="pinyin">Pèi yǐn tuījiàn</div>
           <p class="zh">茉莉绿茶与黑糖奶茶与包子绝配。</p>
           <p class="en">Jasmine green tea and brown sugar milk tea pair perfectly with baozi.</p>
         </article>
+        </div>
       </section>
 
-      <section class="grid cards">
+      <section class="section reveal band" data-anim="zoom">
+        <div class="section-title"><span class="tag">点单流程 How It Works</span><h2 class="zh" style="margin:0">三步到手 · Order in 3 Steps</h2></div>
+        <div class="stepper">
+          <div class="step"><span class="num">1</span><strong class="zh">下单 · Order</strong><p class="muted">在菜单或首页选择口味与数量。</p></div>
+          <div class="step"><span class="num">2</span><strong class="zh">现蒸 · Steam</strong><p class="muted">我们分批现蒸，保持松软多汁。</p></div>
+          <div class="step"><span class="num">3</span><strong class="zh">取餐 · Pickup</strong><p class="muted">到 Commons 附近摊位报订单号取餐。</p></div>
+        </div>
+        <div class="cta-row" style="margin-top:1rem">
+          <a class="btn" href="menu.html">去菜单 · Go to Menu</a>
+          <a class="btn secondary" href="checkout.html">查看购物车 · View Cart</a>
+        </div>
+      </section>
+
+      <section class="section reveal" data-anim="up">
+        <div class="section-title"><span class="tag">学生评价 Reviews</span><h2 class="zh" style="margin:0">热度口碑 · 5 星</h2></div>
+        <div class="grid cards">
         <article class="card">
           <h3 class="zh">学生评价</h3>
           <div class="pinyin">Xuéshēng píngjià</div>
@@ -131,21 +194,21 @@
           <p class="reviewer">Leon Tang</p>
           <p class="zh">五颗星！包子皮软馅鲜，在 Commons 吃到家乡味。</p>
           <p class="pinyin">Wǔ kē xīng! Bāozi pí ruǎn xiàn xiān, zài Commons chī dào jiāxiāng wèi.</p>
-          <p class="en">Soft dough, juicy filling — tastes like home at Commons.</p>
+          <p class="en">Soft dough, juicy filling tastes like home at Commons.</p>
         </article>
         <article class="card">
           <div class="stars" aria-label="5 stars">★★★★★</div>
           <p class="reviewer">Christian Ayala</p>
           <p class="zh">上课前两枚，刚好顶饿，价格也友好。</p>
           <p class="pinyin">Shàngkè qián liǎng méi, gānghǎo dǐng è, jiàgé yě yǒuhǎo.</p>
-          <p class="en">Two before class — filling and affordable.</p>
+          <p class="en">Two before sitting next to Leon Tang in CHIN201 filling and affordable.</p>
         </article>
         <article class="card">
           <div class="stars" aria-label="5 stars">★★★★★</div>
           <p class="reviewer">Katie Treadon</p>
           <p class="zh">咖喱鸡包超香，不辣嘴，配奶茶完美。</p>
           <p class="pinyin">Gālī jī bāo chāo xiāng, bù là zuǐ, pèi nǎichá wánměi.</p>
-          <p class="en">Curry chicken is fragrant, mild heat — perfect with milk tea.</p>
+          <p class="en">Curry chicken is fragrant mild heat perfect with milk tea before I sit behind Leon Tang in CHIN201. </p>
         </article>
         <article class="card">
           <div class="stars" aria-label="5 stars">★★★★★</div>
@@ -154,6 +217,7 @@
           <p class="pinyin">Sù xiàn qīngshuǎng duōzhī, zhēng de qià dào hǎochù.</p>
           <p class="en">Veggie filling is fresh and juicy; perfectly steamed.</p>
         </article>
+        </div>
       </section>
     </main>
 

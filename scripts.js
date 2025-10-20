@@ -64,9 +64,16 @@
     document.querySelectorAll('[data-add]')
       .forEach(btn => btn.addEventListener('click', () => {
         const id = btn.getAttribute('data-add');
-        cart.add(id, 1);
+        // find quantity near the button
+        let qty = 1;
+        const scope = btn.closest('.card, li, tr, .cart-actions') || document;
+        const input = scope.querySelector('input[data-qty]');
+        if (input) qty = Math.max(1, parseInt(input.value || '1', 10));
+        cart.add(id, qty);
         btn.classList.add('added');
         setTimeout(()=>btn.classList.remove('added'), 600);
+        const item = CATALOG[id];
+        if (item) showToast(`${item.zh} ×${qty} 已加入购物车 · Added`);
       }));
   }
 
@@ -86,12 +93,15 @@
           <td>${formatUSD(it.price)}</td>
           <td><input type="number" min="0" step="1" value="${it.qty}" data-qty="${it.id}" style="width:70px"/></td>
           <td>${formatUSD(it.price * it.qty)}</td>
-          <td><button data-remove="${it.id}">×</button></td>
+          <td><button class="remove" data-remove="${it.id}" aria-label="Remove">×</button></td>
         `;
         tbody.appendChild(tr);
       }
     }
-    totalEl.textContent = formatUSD(cart.total());
+    const total = cart.total();
+    totalEl.textContent = formatUSD(total);
+    const total2 = document.querySelector('#cart-total-2');
+    if (total2) total2.textContent = formatUSD(total);
 
     // Bind qty and remove
     tbody.querySelectorAll('[data-qty]').forEach(inp => {
@@ -148,12 +158,70 @@
     els.forEach(el=>io.observe(el));
   }
 
+  function typeHero(){
+    const isHome = document.body.getAttribute('data-page') === 'home';
+    if (!isHome) return;
+    const h1 = document.querySelector('.hero h1');
+    if (!h1) return;
+    const full = h1.textContent.trim();
+    h1.innerHTML = '<span class="tw-wrap"><span class="tw-text"></span><span class="tw-cursor"></span></span>';
+    const t = h1.querySelector('.tw-text');
+    let i = 0;
+    const speed = 80;
+    function step(){
+      if (i <= full.length) {
+        t.textContent = full.slice(0, i++);
+        setTimeout(step, speed);
+      }
+    }
+    step();
+  }
+
+  // subtle parallax for hero image
+  function parallaxHero(){
+    const img = document.querySelector('.hero img');
+    if (!img) return;
+    let ticking = false;
+    function onScroll(){
+      if (!ticking){
+        window.requestAnimationFrame(()=>{
+          const y = Math.min(16, window.scrollY * 0.06);
+          img.style.transform = `translateY(${y}px)`;
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
+  // Toast helper
+  function showToast(text){
+    let cont = document.querySelector('.toast-container');
+    if (!cont) {
+      cont = document.createElement('div');
+      cont.className = 'toast-container';
+      document.body.appendChild(cont);
+    }
+    const t = document.createElement('div');
+    t.className = 'toast';
+    t.textContent = text;
+    cont.appendChild(t);
+    setTimeout(()=>{
+      t.style.opacity = '0';
+      t.style.transform = 'translateY(8px)';
+      setTimeout(()=> t.remove(), 300);
+    }, 1600);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     updateBadge();
     bindMenuButtons();
     renderCheckout();
     handleCheckoutSubmit();
     revealOnScroll();
+    typeHero();
+    parallaxHero();
 
     // Mobile nav toggle
     const toggle = document.querySelector('.nav-toggle');

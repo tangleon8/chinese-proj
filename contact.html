@@ -11,7 +11,10 @@
       <div class="topbar">
         <div class="brand">
           <img src="assets/images/baozi_logo.svg" alt="Logo: baozi" />
-          <div class="title">Retriever <span class="gold">Baozi</span> <span class="zh">包子坊</span></div>
+          <div>
+            <div class="title">Retriever <span class="gold">Baozi</span> <span class="zh">包子坊</span></div>
+            <div class="subtitle">UMBC • Black & Gold</div>
+          </div>
         </div>
         <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰ Menu</button>
         <nav id="primary-nav" class="primary-nav">
@@ -21,7 +24,7 @@
           <a href="business.html">计划 Plan</a>
           <a href="gallery.html">照片 Photos</a>
           <a class="active" href="contact.html">联系 Contact</a>
-          <a href="checkout.html" id="cart-link"><span class="cart-label">购物车 Cart</span><span id="cart-count" class="badge">0</span></a>
+          <a href="checkout.html" id="cart-link" class="cart-cta"><span class="cart-label">购物车 Cart</span><span id="cart-count" class="badge">0</span></a>
         </nav>
       </div>
       <section class="hero">
@@ -32,14 +35,14 @@
             <p class="en">Hours, location, and investor contact.</p>
           </div>
           <div>
-            <img src="assets/images/map.svg" alt="Simple map" style="width:100%;height:auto" />
+            <img src="assets/images/map.svg" alt="Simple map" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
     </header>
 
     <main>
-      <section class="grid cards">
+      <section class="grid cards reveal stagger" data-anim="up">
         <article class="card">
           <h3 class="zh">营业时间</h3>
           <div class="pinyin">Yíngyè shíjiān</div>
@@ -57,9 +60,15 @@
         <article class="card">
           <h3 class="zh">投资联系</h3>
           <div class="pinyin">Tóuzī liánxì</div>
-          <p class="en">Email: invest@retriever-baozi.example</p>
-          <p class="en">Phone: (410) 000‑0000</p>
+          <p class="en">Email: baozi@umbc.edu</p>
+          <p class="en">Phone: (410) 455‑6767</p>
           <p class="zh">欢迎邮件或到店详谈。</p>
+        </article>
+        <article class="card">
+          <h3 class="zh">制作信息</h3>
+          <div class="pinyin">Zhìzuò xìnxī</div>
+          <p class="zh">本网站由 <strong>Leon Tang 汤启亮</strong> 制作。</p>
+          <p class="en">This site was made by <strong>Leon Tang (汤启亮)</strong>.</p>
         </article>
       </section>
     </main>

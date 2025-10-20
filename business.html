@@ -11,7 +11,10 @@
       <div class="topbar">
         <div class="brand">
           <img src="assets/images/baozi_logo.svg" alt="Logo: baozi" />
-          <div class="title">Retriever <span class="gold">Baozi</span> <span class="zh">包子坊</span></div>
+          <div>
+            <div class="title">Retriever <span class="gold">Baozi</span> <span class="zh">包子坊</span></div>
+            <div class="subtitle">UMBC • Black & Gold</div>
+          </div>
         </div>
         <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰ Menu</button>
         <nav id="primary-nav" class="primary-nav">
@@ -21,7 +24,7 @@
           <a class="active" href="business.html">计划 Plan</a>
           <a href="gallery.html">照片 Photos</a>
           <a href="contact.html">联系 Contact</a>
-          <a href="checkout.html" id="cart-link"><span class="cart-label">购物车 Cart</span><span id="cart-count" class="badge">0</span></a>
+          <a href="checkout.html" id="cart-link" class="cart-cta"><span class="cart-label">购物车 Cart</span><span id="cart-count" class="badge">0</span></a>
         </nav>
       </div>
       <section class="hero">
@@ -33,14 +36,14 @@
             <div class="cta-row"><a class="btn" href="#invest">现在投资 Invest Now</a></div>
           </div>
           <div>
-            <img src="assets/images/investors.svg" alt="Investors discussing" style="width:100%;height:auto" />
+            <img src="assets/images/investors.svg" alt="Investors discussing" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
     </header>
 
     <main>
-      <section class="grid cards">
+      <section class="grid cards reveal stagger" data-anim="up">
         <article class="card">
           <h3 class="zh">市场分析</h3>
           <div class="pinyin">Shìchǎng fēnxī</div>
@@ -64,7 +67,7 @@
         </article>
       </section>
 
-      <section class="card">
+      <section class="card reveal" data-anim="zoom">
         <h2 class="zh">成本与毛利估算</h2>
         <div class="pinyin">Chéngběn yǔ máolì gūsuàn</div>
         <table>
@@ -118,7 +121,7 @@
         <p class="en">Figures are illustrative for planning purposes, conservatively estimated.</p>
       </section>
 
-      <section class="grid cards">
+      <section class="grid cards reveal stagger" data-anim="left">
         <article class="card">
           <h3 class="zh">运营计划</h3>
           <div class="pinyin">Yùnyíng jìhuà</div>
@@ -148,7 +151,7 @@
         </article>
       </section>
 
-      <section id="invest" class="card">
+      <section id="invest" class="card reveal" data-anim="right">
         <h2 class="zh">为什么值得投资</h2>
         <div class="pinyin">Wèishénme zhíde tóuzī</div>
         <ul>
